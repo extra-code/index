@@ -40,8 +40,8 @@
       "observed": "2026-08-07T16:49:26Z"
     },
     "slim-3.12": {
-      "content": "sha256:33c1072b8cf682b997f7cd856dbd774860becde415750cc2b159de7c60b7c869",
-      "observed": "2026-11-25T00:20:11Z"
+      "content": "sha256:b50bcb252d3d9beedcd57816e8df371a664797e23219a31906925c8cda251ed5",
+      "observed": "2026-12-03T12:05:25Z"
     },
     "slim-3": {
       "content": "sha256:9e1a74accef36b1126ef56de94a4b40dc09cc631fbebffe1c68e64dcb47f60ca",
@@ -524,8 +524,8 @@
       "observed": "2026-10-26T16:41:28Z"
     },
     "slim-3.12.16": {
-      "content": "sha256:33c1072b8cf682b997f7cd856dbd774860becde415750cc2b159de7c60b7c869",
-      "observed": "2026-11-25T00:20:11Z"
+      "content": "sha256:b50bcb252d3d9beedcd57816e8df371a664797e23219a31906925c8cda251ed5",
+      "observed": "2026-12-03T12:05:25Z"
     },
     "slim-3.13.18_20261026": {
       "content": "sha256:ab8e754161430a514619a2a548985260b4c7f1e2de1dfad055f8b939cb15f2bc",
@@ -638,6 +638,30 @@
     "3.14.10_20261124": {
       "content": "sha256:56b2780ffa94c8a480d7b61a5b2e1346b29701fa89db226000e3789121f618bd",
       "observed": "2026-11-25T00:20:11Z"
+    },
+    "slim-3.12.16_20261201": {
+      "content": "sha256:b50bcb252d3d9beedcd57816e8df371a664797e23219a31906925c8cda251ed5",
+      "observed": "2026-12-03T12:05:25Z"
+    },
+    "slim-3.13.18_20261201": {
+      "content": "sha256:5068d70d3d4e99a916c6a0172ce558d2ba4e5f2d522522a966d454e108e74c2c",
+      "observed": "2026-12-02T07:36:19Z"
+    },
+    "slim-3.14.10_20261201": {
+      "content": "sha256:ae47cca55d8580f0af3ce7c63f4124e486219196538795d14fa6fc0e120b57ea",
+      "observed": "2026-12-02T07:36:19Z"
+    },
+    "3.12.16_20261201": {
+      "content": "sha256:2277218ccaa01951eff03893aada937a13fef2e273dff1445699f2daff1216ae",
+      "observed": "2026-12-02T07:36:19Z"
+    },
+    "3.13.18_20261201": {
+      "content": "sha256:863f8342bcc3966ed84a75d94cfd1ed5a410be5c7b57948f45f1a89452e77679",
+      "observed": "2026-12-02T07:36:19Z"
+    },
+    "3.14.10_20261201": {
+      "content": "sha256:2a41edbf08f792e719c05bfd8adda08dcd0b54b3491d57ea7fe4308f768bceb5",
+      "observed": "2026-12-02T07:36:19Z"
     }
   }
 }
