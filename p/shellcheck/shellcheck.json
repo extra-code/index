@@ -41,12 +41,20 @@
       "observed": "2026-08-02T10:09:03Z"
     },
     "0": {
-      "content": "sha256:cd9b61690d83069cced04e17c5d8288e3f3b32c3cc2ffca36e69c18951128210",
-      "observed": "2026-08-02T10:09:03Z"
+      "content": "sha256:c29be146bbc192f6abe51f5bf2c9d6fbb8ace0e8c0d842b0cb8cf610fe04d670",
+      "observed": "2026-12-03T09:01:00Z"
     },
     "latest": {
-      "content": "sha256:cd9b61690d83069cced04e17c5d8288e3f3b32c3cc2ffca36e69c18951128210",
-      "observed": "2026-08-02T10:09:03Z"
+      "content": "sha256:c29be146bbc192f6abe51f5bf2c9d6fbb8ace0e8c0d842b0cb8cf610fe04d670",
+      "observed": "2026-12-03T09:01:00Z"
+    },
+    "0.12.0": {
+      "content": "sha256:c29be146bbc192f6abe51f5bf2c9d6fbb8ace0e8c0d842b0cb8cf610fe04d670",
+      "observed": "2026-12-03T09:01:00Z"
+    },
+    "0.12": {
+      "content": "sha256:c29be146bbc192f6abe51f5bf2c9d6fbb8ace0e8c0d842b0cb8cf610fe04d670",
+      "observed": "2026-12-03T09:01:00Z"
     }
   }
 }
