@@ -47,12 +47,12 @@
       "observed": "2026-10-21T08:53:41Z"
     },
     "0": {
-      "content": "sha256:db5b02fe6b518c0ab1bc7dd4c3326b98ca08e5fec0d4566d338c09f06571be55",
-      "observed": "2026-10-21T08:53:41Z"
+      "content": "sha256:ff04d789a94ade8be93b3e8082f74a280bfb069a479db200acfb92d4f6876ce4",
+      "observed": "2026-12-04T08:48:33Z"
     },
     "latest": {
-      "content": "sha256:db5b02fe6b518c0ab1bc7dd4c3326b98ca08e5fec0d4566d338c09f06571be55",
-      "observed": "2026-10-21T08:53:41Z"
+      "content": "sha256:ff04d789a94ade8be93b3e8082f74a280bfb069a479db200acfb92d4f6876ce4",
+      "observed": "2026-12-04T08:48:33Z"
     },
     "0.11.2_20260801": {
       "content": "sha256:1b218431e1b883ee3f960977c718e7166a3e91543f58683636f601ca77989729",
@@ -149,6 +149,18 @@
     "0.11.7": {
       "content": "sha256:db5b02fe6b518c0ab1bc7dd4c3326b98ca08e5fec0d4566d338c09f06571be55",
       "observed": "2026-10-21T08:53:41Z"
+    },
+    "0.12.0_20261204": {
+      "content": "sha256:ff04d789a94ade8be93b3e8082f74a280bfb069a479db200acfb92d4f6876ce4",
+      "observed": "2026-12-04T08:48:33Z"
+    },
+    "0.12.0": {
+      "content": "sha256:ff04d789a94ade8be93b3e8082f74a280bfb069a479db200acfb92d4f6876ce4",
+      "observed": "2026-12-04T08:48:33Z"
+    },
+    "0.12": {
+      "content": "sha256:ff04d789a94ade8be93b3e8082f74a280bfb069a479db200acfb92d4f6876ce4",
+      "observed": "2026-12-04T08:48:33Z"
     }
   }
 }
