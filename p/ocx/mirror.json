@@ -11,9 +11,9 @@
   "deprecated_message": null,
   "created": "2026-07-26",
   "desc": {
-    "digest": "sha256:72d1466f17726a76e2676872941917679e5964193feb5315513c3f71180bc242",
+    "digest": "sha256:c8a97e21109f31320be5d35bc7666551653ea8198f59ef87b80262476925305d",
     "title": "OCX Mirror",
-    "description": "Mirror upstream tool releases into OCI registries as OCX packages",
+    "description": "Mirror upstream tool releases, or packages built from source, into OCI registries as OCX packages",
     "keywords": [
       "mirror",
       "oci",
@@ -22,7 +22,7 @@
       "ci",
       "ocx"
     ],
-    "readme": "sha256:9104dadc71c59466770115777f680278fd0e7c8125ae462216c6fae862efdd8d",
+    "readme": "sha256:0a6f60f86b0de92fc721258ce9c4254eaf3936492ed009a1988a42458f157062",
     "logo": "sha256:5d8afbaf6ef2cafd09dad44e199cd56b3b9653f7056705f08c43b69a20e1eef2"
   },
   "tags": {
@@ -159,8 +159,8 @@
       "observed": "2026-11-16T01:18:38Z"
     },
     "0.6.5-canary": {
-      "content": "sha256:112abf9116956b658f2cba5c89ecdb431c027c819e6539891f81b8c23f389523",
-      "observed": "2026-12-04T17:56:11Z",
+      "content": "sha256:c7f8955a9fbfc7de5f7a34dc842aa042d71ed05e3f49173f689bec9ce8c22242",
+      "observed": "2026-12-04T21:57:34Z",
       "ephemeral": true
     },
     "0.6.5-canary_20261201081218": {
@@ -191,6 +191,11 @@
     "0.6.5-canary_20261204173744": {
       "content": "sha256:112abf9116956b658f2cba5c89ecdb431c027c819e6539891f81b8c23f389523",
       "observed": "2026-12-04T17:56:11Z",
+      "ephemeral": true
+    },
+    "0.6.5-canary_20261204213844": {
+      "content": "sha256:c7f8955a9fbfc7de5f7a34dc842aa042d71ed05e3f49173f689bec9ce8c22242",
+      "observed": "2026-12-04T21:57:34Z",
       "ephemeral": true
     }
   }
