@@ -11,9 +11,9 @@
   "deprecated_message": null,
   "created": "2026-07-26",
   "desc": {
-    "digest": "sha256:72d1466f17726a76e2676872941917679e5964193feb5315513c3f71180bc242",
+    "digest": "sha256:c8a97e21109f31320be5d35bc7666551653ea8198f59ef87b80262476925305d",
     "title": "OCX Mirror",
-    "description": "Mirror upstream tool releases into OCI registries as OCX packages",
+    "description": "Mirror upstream tool releases, or packages built from source, into OCI registries as OCX packages",
     "keywords": [
       "mirror",
       "oci",
@@ -22,7 +22,7 @@
       "ci",
       "ocx"
     ],
-    "readme": "sha256:9104dadc71c59466770115777f680278fd0e7c8125ae462216c6fae862efdd8d",
+    "readme": "sha256:0a6f60f86b0de92fc721258ce9c4254eaf3936492ed009a1988a42458f157062",
     "logo": "sha256:5d8afbaf6ef2cafd09dad44e199cd56b3b9653f7056705f08c43b69a20e1eef2"
   },
   "tags": {
@@ -158,19 +158,9 @@
       "content": "sha256:0eb9f899195ee42bbbb7a9e71482fb6c7e3b14a8b95dc32a66ee5bf3e1aee070",
       "observed": "2026-11-16T01:18:38Z"
     },
-    "0.6.5-canary_20261130112423": {
-      "content": "sha256:4ffb1975260a2d9025fe9b5c9cbf70fad69f0b524f0d047f817791c40b0c629f",
-      "observed": "2026-11-30T11:40:51Z",
-      "ephemeral": true
-    },
     "0.6.5-canary": {
-      "content": "sha256:c0053c0078d062f53ba9062dc03683c9962f290d1bea6698952f7145b6f3a5ac",
-      "observed": "2026-12-02T21:44:32Z",
-      "ephemeral": true
-    },
-    "0.6.5-canary_20261130205158": {
-      "content": "sha256:2fc73a57a7ccea1c4d89a089a8828b7c43072781c3a6cba081f373333e4d8984",
-      "observed": "2026-11-30T21:08:10Z",
+      "content": "sha256:c7f8955a9fbfc7de5f7a34dc842aa042d71ed05e3f49173f689bec9ce8c22242",
+      "observed": "2026-12-04T21:57:34Z",
       "ephemeral": true
     },
     "0.6.5-canary_20261201081218": {
@@ -178,14 +168,34 @@
       "observed": "2026-12-01T08:28:56Z",
       "ephemeral": true
     },
-    "0.6.5-canary_20261124122053": {
-      "content": "sha256:e002b1df126cad20a7cc0a814d0dcdbdb36d12e25bc54d3a6d787d07d9dfd896",
-      "observed": "2026-12-01T22:46:53Z",
-      "ephemeral": true
-    },
     "0.6.5-canary_20261202212624": {
       "content": "sha256:c0053c0078d062f53ba9062dc03683c9962f290d1bea6698952f7145b6f3a5ac",
       "observed": "2026-12-02T21:44:32Z",
+      "ephemeral": true
+    },
+    "0.6.5-canary_20261203163346": {
+      "content": "sha256:d314c060d85b2c225e1bb5a2f133d5fd066f428b105d7e1d5f8b82c24caae843",
+      "observed": "2026-12-03T16:52:25Z",
+      "ephemeral": true
+    },
+    "0.6.5-canary_20261204115125": {
+      "content": "sha256:4703a0b589abf6ccdaefbfab706f01109a6dae816c28384bc0cb541831791c59",
+      "observed": "2026-12-04T12:10:23Z",
+      "ephemeral": true
+    },
+    "0.6.5-canary_20261204124050": {
+      "content": "sha256:abae2aaede788b0627f76d4e7c1df587f309ab8679162452c9196428147f5241",
+      "observed": "2026-12-04T12:59:48Z",
+      "ephemeral": true
+    },
+    "0.6.5-canary_20261204173744": {
+      "content": "sha256:112abf9116956b658f2cba5c89ecdb431c027c819e6539891f81b8c23f389523",
+      "observed": "2026-12-04T17:56:11Z",
+      "ephemeral": true
+    },
+    "0.6.5-canary_20261204213844": {
+      "content": "sha256:c7f8955a9fbfc7de5f7a34dc842aa042d71ed05e3f49173f689bec9ce8c22242",
+      "observed": "2026-12-04T21:57:34Z",
       "ephemeral": true
     }
   }
