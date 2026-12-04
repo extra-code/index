@@ -47,12 +47,12 @@
       "observed": "2026-09-02T21:36:35Z"
     },
     "2026": {
-      "content": "sha256:145511c2ab43d45356624035b2b5091799280a6943fb9ccf922985faad46a94c",
-      "observed": "2026-12-04T08:28:48Z"
+      "content": "sha256:e0c2c2f109291b356bfc91be89f250bd6bf96478b86dc6a6c89e7db0b93b9c59",
+      "observed": "2026-12-04T21:42:54Z"
     },
     "latest": {
-      "content": "sha256:145511c2ab43d45356624035b2b5091799280a6943fb9ccf922985faad46a94c",
-      "observed": "2026-12-04T08:28:48Z"
+      "content": "sha256:e0c2c2f109291b356bfc91be89f250bd6bf96478b86dc6a6c89e7db0b93b9c59",
+      "observed": "2026-12-04T21:42:54Z"
     },
     "2026.8.1_20260803": {
       "content": "sha256:2f96daa5fd73c755a8c2039e4ad759b203a6614810e4062c5b5311b96a278301",
@@ -675,8 +675,8 @@
       "observed": "2026-12-02T05:02:02Z"
     },
     "2026.12": {
-      "content": "sha256:145511c2ab43d45356624035b2b5091799280a6943fb9ccf922985faad46a94c",
-      "observed": "2026-12-04T08:28:48Z"
+      "content": "sha256:e0c2c2f109291b356bfc91be89f250bd6bf96478b86dc6a6c89e7db0b93b9c59",
+      "observed": "2026-12-04T21:42:54Z"
     },
     "2026.12.1_20261203": {
       "content": "sha256:b532bd0a2bf8ddbf2c8967ec986ee0dbabcd0554c3814270422392b2868f335e",
@@ -701,6 +701,14 @@
     "2026.12.2": {
       "content": "sha256:145511c2ab43d45356624035b2b5091799280a6943fb9ccf922985faad46a94c",
       "observed": "2026-12-04T08:28:48Z"
+    },
+    "2026.12.3_20261204": {
+      "content": "sha256:e0c2c2f109291b356bfc91be89f250bd6bf96478b86dc6a6c89e7db0b93b9c59",
+      "observed": "2026-12-04T21:42:54Z"
+    },
+    "2026.12.3": {
+      "content": "sha256:e0c2c2f109291b356bfc91be89f250bd6bf96478b86dc6a6c89e7db0b93b9c59",
+      "observed": "2026-12-04T21:42:54Z"
     }
   }
 }
