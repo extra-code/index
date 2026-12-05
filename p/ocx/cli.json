@@ -186,79 +186,9 @@
       "content": "sha256:c98849e1540993e8f2b8c5f55d3f6077233313d44ecf0d952b6012b894edef3e",
       "observed": "2026-11-15T22:46:22Z"
     },
-    "0.6.8-canary": {
-      "content": "sha256:d3d6a436c83500ce4c3e8a4c154adbc34a5633ad99f759f3019bc07b5b65be46",
-      "observed": "2026-12-02T22:18:32Z",
-      "ephemeral": true
-    },
-    "0.6.8-canary_20261130111742": {
-      "content": "sha256:f3fd5e602d044a8cdde78eb881bff89ce893fad936937cc7cd383182c40b9f81",
-      "observed": "2026-11-30T11:37:36Z",
-      "ephemeral": true
-    },
-    "0.6.8-canary_20261201213816": {
-      "content": "sha256:85b776e66f947e1a6af2769b1981618f34dc06974a23a9ad3ef666991fc49edd",
-      "observed": "2026-12-01T21:59:07Z",
-      "ephemeral": true
-    },
-    "0.6.8-canary_20261202133104": {
-      "content": "sha256:3bbc40f174445ea7297c3585c3076a5881efb41bb40e404716aa4e34ad4062e3",
-      "observed": "2026-12-02T13:51:17Z",
-      "ephemeral": true
-    },
-    "0.6.8-canary_20261202165350": {
-      "content": "sha256:87ce195f80d082c41f73b3d338c89653af57787d074d75edd8640ab24d513d55",
-      "observed": "2026-12-02T17:13:02Z",
-      "ephemeral": true
-    },
-    "0.6.8-canary_20261202215829": {
-      "content": "sha256:d3d6a436c83500ce4c3e8a4c154adbc34a5633ad99f759f3019bc07b5b65be46",
-      "observed": "2026-12-02T22:18:32Z",
-      "ephemeral": true
-    },
-    "0.6.8-canary_20261201205730": {
-      "content": "sha256:730a035bfb1ae9b4bb4688a38e4a92ff9e6658229133d050242840a1d80792d7",
-      "observed": "2026-12-03T04:02:41Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261203113127": {
-      "content": "sha256:b03438cf9a0eb4fb5ebf3c6a3d77d213cb43141466dd26da70a03ab9b71df8f1",
-      "observed": "2026-12-03T11:49:30Z",
-      "ephemeral": true
-    },
     "0.7.0-canary": {
-      "content": "sha256:55215363c76fb10efc4a60fdf3eee22a768c88d2db6a00d241b015b8e7bdbc4c",
-      "observed": "2026-12-05T09:06:48Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261203202437": {
-      "content": "sha256:7aebe6f759c534dbf98bcd58416e22d2f0a86ab890aa79926785f831c0da828c",
-      "observed": "2026-12-03T20:46:10Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261203213502": {
-      "content": "sha256:5d70305e79250303291d10ad7dab1cdd737a270e59919fa6925e7cb0492c1777",
-      "observed": "2026-12-03T21:54:37Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261204095451": {
-      "content": "sha256:c80cec3ba260781bb40f6cc3b4edb26b28ed3d7d30dae98118bc8e89d2655b4b",
-      "observed": "2026-12-04T10:15:32Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261204114541": {
-      "content": "sha256:3c2ba0d33b19dfcdaaf61019d69a415d49ddaa61d226af5098b46547ea34d431",
-      "observed": "2026-12-04T12:05:29Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261204212523": {
-      "content": "sha256:b43d09fc328f523b5f28d9b10e17d3746b8739df48bfaf02ca3b669e556bb451",
-      "observed": "2026-12-04T21:46:37Z",
-      "ephemeral": true
-    },
-    "0.7.0-canary_20261204231739": {
-      "content": "sha256:fdaed65e38f24c50b8ee6e35d248268c21b564f3ea9866f30ebb442852f8b064",
-      "observed": "2026-12-04T23:38:23Z",
+      "content": "sha256:a3173d4d0e8e8538f227ababe8850ce7e0491cf971295f05dcd7d040e5498be9",
+      "observed": "2026-12-05T18:29:03Z",
       "ephemeral": true
     },
     "0.7.0-canary_20261204233851": {
@@ -274,6 +204,11 @@
     "0.7.0-canary_20261205084542": {
       "content": "sha256:55215363c76fb10efc4a60fdf3eee22a768c88d2db6a00d241b015b8e7bdbc4c",
       "observed": "2026-12-05T09:06:48Z",
+      "ephemeral": true
+    },
+    "0.7.0-canary_20261205180950": {
+      "content": "sha256:a3173d4d0e8e8538f227ababe8850ce7e0491cf971295f05dcd7d040e5498be9",
+      "observed": "2026-12-05T18:29:03Z",
       "ephemeral": true
     }
   }
