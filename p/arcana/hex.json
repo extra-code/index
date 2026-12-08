@@ -10,7 +10,20 @@
   "status": "active",
   "deprecated_message": null,
   "created": "2026-12-08",
-  "desc": null,
+  "desc": {
+    "digest": "sha256:de4dd0f24eba1b3a1ca8165d2eec3bb07887ff1e5d55c16c620242b420f287e2",
+    "title": "hex",
+    "description": "hex: the arcana swarm CLI and gate daemon",
+    "keywords": [
+      "hex",
+      "arcana",
+      "ai",
+      "agents",
+      "gate"
+    ],
+    "readme": "sha256:a43ef43f4fcd8722822465b9aea53ec21a6126998864daf0bdafe310b1f31280",
+    "logo": "sha256:1ec56aebbb94dc622a043ccfa085104925104b6f270ee19969efe15a7f04e218"
+  },
   "publishers": [
     {
       "kind": "keyless",
@@ -21,5 +34,22 @@
       }
     }
   ],
-  "tags": {}
+  "tags": {
+    "0.7.0": {
+      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
+      "observed": "2026-12-08T17:06:53Z"
+    },
+    "0.7": {
+      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
+      "observed": "2026-12-08T17:06:53Z"
+    },
+    "0": {
+      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
+      "observed": "2026-12-08T17:06:53Z"
+    },
+    "latest": {
+      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
+      "observed": "2026-12-08T17:06:53Z"
+    }
+  }
 }
