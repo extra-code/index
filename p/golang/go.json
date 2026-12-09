@@ -430,6 +430,14 @@
     "1.27.5_20261208": {
       "content": "sha256:6a49057ec04665ddeac4b3ef1f0762adfcde0c50bf574f00cb24bbf36a1596e5",
       "observed": "2026-12-08T19:30:47Z"
+    },
+    "1.26.12_20261209": {
+      "content": "sha256:20172de77123c120e7ef6cdec862829e122a1d7cc02e8b8ba994ed325b3e95d2",
+      "observed": "2026-12-09T12:27:49Z"
+    },
+    "1.27.5_20261209": {
+      "content": "sha256:99c49faf2e04e1f3526d70400eeba5d3ef5713b0ca9d16e10df336ed9539629d",
+      "observed": "2026-12-09T12:27:49Z"
     }
   }
 }
